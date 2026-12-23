@@ -1,0 +1,26 @@
+# M. Amirul Fatih | Informatics Student & AI Enthusiast
+
+> M. Amirul Fatih is an Informatics student at Universitas Islam Nahdlatul Ulama (UNISNU) Jepara, Indonesia, interested in software engineering, artificial intelligence, and emerging technologies. Currently exploring AI-powered agents, intelligent automation, data engineering, and technology-driven visual experiences. This site is a work in progress: career details, testimonials, and services are clearly marked placeholders; contact details, the GitHub profile, certificate, and two public project entries are real.
+
+Canonical site: https://amirulfatih.example.com (placeholder domain — update before deploy)
+Languages: English, Bahasa Indonesia, 中文 (EN/ID/ZH switch)
+Location: Jepara, Central Java, Indonesia · Asia/Jakarta (WIB, GMT+7)
+Contact: amirulfatih35@gmail.com · +62 857-1395-6322 (WhatsApp)
+GitHub: https://github.com/Project-FA
+Other social handles (still placeholders): https://www.instagram.com/amirulfatih/ · https://www.tiktok.com/@amirulfatih · https://www.youtube.com/@amirulfatih · https://www.linkedin.com/in/amirulfatih
+
+## Pages
+- [Home](https://amirulfatih.example.com/): introduction, selected projects, about, services, certificate, FAQ, live module.
+- [Projects](https://amirulfatih.example.com/projects): 2 real project entries, filterable by category and searchable by tech.
+- [Career](https://amirulfatih.example.com/career): 1 placeholder education entry (Informatics S1, UNISNU Jepara).
+- [Certificates](https://amirulfatih.example.com/certificates): 1 verified certificate — Dicoding Academy, Spec-Driven Development dengan Kiro (credential QLZ9N9K79Z5D).
+- [Contact](https://amirulfatih.example.com/contact): message form that opens WhatsApp, real email/WhatsApp/GitHub details, FAQ.
+
+## Projects
+- [Roast Arena](https://amirulfatih.example.com/projects/roast-arena): offline browser mini-game dueling RoastBot 9000 with Indonesian roasts — three arena modes, combo/crit system, accessible keyboard controls, Web Audio SFX, and downloadable result card. Vanilla JavaScript, HTML, CSS; no dependencies. Source: https://github.com/Project-FA/roast-arena
+- [MSM Royal Furniture — Gebyok Catalog](https://amirulfatih.example.com/projects/web-katalog-gebyok): static product catalog for a Jepara teak wood gebyok and carved furniture business — 6 JSON-driven products, gallery lightbox, testimonials, FAQ, filters, product modals, and WhatsApp order/consultation links. HTML, CSS, JavaScript, JSON. Live: https://project-fa.github.io/Web-katalog-gebyok/ · Source: https://github.com/Project-FA/Web-katalog-gebyok
+
+## Notes
+- Real data set: name, bio, location, contact details, GitHub profile, Dicoding Academy certificate, and two public projects (Roast Arena, MSM Royal Furniture — Gebyok Catalog).
+- Still placeholders: education start year and academic details, testimonials, services/pricing, other social handles, CV PDFs, remaining placeholder images, and the example.com domain.
+- Source repository components and CSS retain the original cloned "fiqtor" internal directory naming; user-facing content belongs to M. Amirul Fatih.
