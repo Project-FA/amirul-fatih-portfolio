@@ -1,0 +1,1036 @@
+{
+  "name": "Amirul Fatih",
+  "alias": "Amirul",
+  "owner": "M. Amirul Fatih",
+  "legalName": "M. Amirul Fatih",
+  "role": "Informatics Student · AI & Software Enthusiast",
+  "headline": "M. Amirul Fatih is an Informatics student at UNISNU Jepara, Indonesia, exploring software engineering, artificial intelligence, and emerging technologies.",
+  "bio": {
+    "en": "I'm M. Amirul Fatih, an Informatics student at Universitas Islam Nahdlatul Ulama (UNISNU) Jepara, Indonesia, with a strong interest in software engineering, artificial intelligence, and emerging technologies. I enjoy exploring how technology works, building practical solutions, and experimenting with ideas that connect software development, automation, and AI. My current interests include developing AI-powered agents, intelligent automation systems, data engineering technologies, and technology-driven visual experiences. Rather than simply using technology, I am passionate about understanding it, experimenting with it, and building things from the ground up. My goal is to continuously grow as a developer, build meaningful projects, and turn innovative ideas into functional products.",
+    "id": "Saya M. Amirul Fatih, mahasiswa Informatika di Universitas Islam Nahdlatul Ulama (UNISNU) Jepara, Indonesia, dengan minat kuat pada rekayasa perangkat lunak, kecerdasan buatan, dan teknologi yang sedang berkembang. Saya senang mengeksplorasi cara kerja teknologi, membangun solusi praktis, dan bereksperimen dengan ide yang menghubungkan pengembangan perangkat lunak, otomasi, dan AI. Minat saya saat ini mencakup pengembangan agen berbasis AI, sistem otomasi cerdas, teknologi rekayasa data, dan pengalaman visual berbasis teknologi. Daripada sekadar memakai teknologi, saya bersemangat memahaminya, bereksperimen dengannya, dan membangun sesuatu dari awal. Tujuan saya adalah terus tumbuh sebagai developer, membangun proyek yang bermakna, dan mengubah ide inovatif menjadi produk yang berfungsi.",
+    "zh": "我是 M. Amirul Fatih，就读于印度尼西亚 Universitas Islam Nahdlatul Ulama（UNISNU）Jepara 的信息学专业，对软件工程、人工智能和新兴技术有浓厚兴趣。我喜欢探索技术的工作原理、构建实用解决方案，并尝试把软件开发、自动化和 AI 连接起来的想法。我目前关注的方向包括 AI 智能体开发、智能自动化系统、数据工程技术以及技术驱动的视觉体验。比起单纯使用技术，我更热衷于理解它、试验它，并从头开始构建东西。我的目标是不断成长为更好的开发者，打造有意义的项目，把创新想法变成真正可用的产品。"
+  },
+  "location": {
+    "en": "Jepara, Central Java, Indonesia",
+    "id": "Jepara, Jawa Tengah, Indonesia",
+    "zh": "印度尼西亚 中爪哇省 杰帕拉"
+  },
+  "years": 1,
+  "clients": 0,
+  "email": "amirulfatih35@gmail.com",
+  "businessEmail": "amirulfatih35@gmail.com",
+  "wa": "6285713956322",
+  "github": "Project-FA",
+  "wakatime": "amirulfatih",
+  "tz": "Asia/Jakarta",
+  "tzLabel": "WIB",
+  "portrait": "/img/amirul-fatih-avatar.jpg",
+  "resume": {
+    "creativeEn": "/pdf/Amirul_Fatih-Creative_CV-en.pdf",
+    "creativeId": "/pdf/Amirul_Fatih-Creative_CV-id.pdf",
+    "atsEn": "/pdf/Amirul_Fatih-CV-en.pdf",
+    "atsId": "/pdf/Amirul_Fatih-CV-id.pdf"
+  },
+  "company": {
+    "name": "Amirul Fatih",
+    "url": "https://github.com/Project-FA",
+    "aiUrl": "",
+    "educationUrl": "https://unisnu.ac.id",
+    "marketplaceUrl": "",
+    "templatesUrl": "",
+    "image": "/img/amirul-fatih-avatar.jpg"
+  },
+  "social": {
+    "instagram": "https://www.instagram.com/amirulfatih/",
+    "tiktok": "https://www.tiktok.com/@amirulfatih",
+    "youtube": "https://www.youtube.com/@amirulfatih",
+    "linkedin": "https://www.linkedin.com/in/amirulfatih",
+    "github": "https://github.com/Project-FA",
+    "threads": "https://www.threads.net/@amirulfatih"
+  },
+  "stack": [
+    "TypeScript",
+    "JavaScript",
+    "Python",
+    "React",
+    "Next.js",
+    "Node.js",
+    "Tailwind CSS",
+    "Express",
+    "Laravel",
+    "PHP",
+    "MySQL",
+    "PostgreSQL",
+    "Docker",
+    "OpenAI",
+    "Gemini",
+    "n8n",
+    "Three.js",
+    "AWS"
+  ],
+  "services": [
+    {
+      "slug": "web-development-placeholder",
+      "title": {
+        "en": "Web Development — Placeholder",
+        "id": "Pengembangan Web — Placeholder",
+        "zh": "Web 开发 — 占位"
+      },
+      "desc": {
+        "en": "Placeholder service — replace with a real service description. Currently focused on learning modern web development.",
+        "id": "Layanan placeholder — ganti dengan deskripsi layanan asli. Saat ini fokus mempelajari pengembangan web modern.",
+        "zh": "占位服务 — 请替换为真实服务说明。目前专注于学习现代 Web 开发。"
+      },
+      "meta": {
+        "en": "Placeholder · Learning focus · Web",
+        "id": "Placeholder · Fokus belajar · Web",
+        "zh": "占位 · 学习方向 · Web"
+      },
+      "fitsFor": {
+        "en": "Placeholder — replace with the type of work this service is for.",
+        "id": "Placeholder — ganti dengan jenis pekerjaan yang cocok untuk layanan ini.",
+        "zh": "占位 — 请替换为适合此服务的项目类型。"
+      },
+      "amountIDR": 0,
+      "from": {
+        "en": "Contact for a quote (placeholder)",
+        "id": "Hubungi untuk penawaran (placeholder)",
+        "zh": "联系获取报价（占位）"
+      }
+    },
+    {
+      "slug": "ai-automation-placeholder",
+      "title": {
+        "en": "AI & Automation — Placeholder",
+        "id": "AI & Otomasi — Placeholder",
+        "zh": "AI 与自动化 — 占位"
+      },
+      "desc": {
+        "en": "Placeholder service — replace with a real service description. Areas of interest: AI-powered agents and intelligent automation.",
+        "id": "Layanan placeholder — ganti dengan deskripsi layanan asli. Area minat: agen berbasis AI dan otomasi cerdas.",
+        "zh": "占位服务 — 请替换为真实服务说明。兴趣方向：AI 智能体和智能自动化。"
+      },
+      "meta": {
+        "en": "Placeholder · AI agents · Automation",
+        "id": "Placeholder · Agen AI · Otomasi",
+        "zh": "占位 · AI 智能体 · 自动化"
+      },
+      "fitsFor": {
+        "en": "Placeholder — replace with the type of work this service is for.",
+        "id": "Placeholder — ganti dengan jenis pekerjaan yang cocok untuk layanan ini.",
+        "zh": "占位 — 请替换为适合此服务的项目类型。"
+      },
+      "amountIDR": 0,
+      "from": {
+        "en": "Contact for a quote (placeholder)",
+        "id": "Hubungi untuk penawaran (placeholder)",
+        "zh": "联系获取报价（占位）"
+      }
+    },
+    {
+      "slug": "data-scripting-placeholder",
+      "title": {
+        "en": "Data & Scripting — Placeholder",
+        "id": "Data & Skrip — Placeholder",
+        "zh": "数据与脚本 — 占位"
+      },
+      "desc": {
+        "en": "Placeholder service — replace with a real service description. Areas of interest: data engineering technologies and practical scripting.",
+        "id": "Layanan placeholder — ganti dengan deskripsi layanan asli. Area minat: teknologi rekayasa data dan skrip praktis.",
+        "zh": "占位服务 — 请替换为真实服务说明。兴趣方向：数据工程技术和实用脚本。"
+      },
+      "meta": {
+        "en": "Placeholder · Data engineering · Python",
+        "id": "Placeholder · Rekayasa data · Python",
+        "zh": "占位 · 数据工程 · Python"
+      },
+      "fitsFor": {
+        "en": "Placeholder — replace with the type of work this service is for.",
+        "id": "Placeholder — ganti dengan jenis pekerjaan yang cocok untuk layanan ini.",
+        "zh": "占位 — 请替换为适合此服务的项目类型。"
+      },
+      "amountIDR": 0,
+      "from": {
+        "en": "Contact for a quote (placeholder)",
+        "id": "Hubungi untuk penawaran (placeholder)",
+        "zh": "联系获取报价（占位）"
+      }
+    }
+  ],
+  "process": [
+    {
+      "title": {
+        "en": "Talk",
+        "id": "Ngobrol",
+        "zh": "沟通"
+      },
+      "desc": {
+        "en": "Share the idea, goal, or problem. We turn it into clear, written requirements.",
+        "id": "Ceritakan ide, tujuan, atau masalahnya. Kita ubah menjadi kebutuhan tertulis yang jelas.",
+        "zh": "分享想法、目标或问题，将其整理为清晰的书面需求。"
+      }
+    },
+    {
+      "title": {
+        "en": "Plan",
+        "id": "Rencana",
+        "zh": "规划"
+      },
+      "desc": {
+        "en": "Break the scope into small steps, choose the right tools, and agree on a realistic timeline.",
+        "id": "Pecah lingkup menjadi langkah kecil, pilih alat yang tepat, dan sepakati jadwal yang realistis.",
+        "zh": "把范围拆分为小步骤，选择合适工具，并确定切实可行的时间表。"
+      }
+    },
+    {
+      "title": {
+        "en": "Build",
+        "id": "Bangun",
+        "zh": "构建"
+      },
+      "desc": {
+        "en": "Work happens in visible increments so progress can be reviewed and feedback given along the way.",
+        "id": "Pekerjaan berjalan dalam tahap yang terlihat sehingga kemajuan bisa ditinjau dan masukan diberikan di tengah jalan.",
+        "zh": "以可见的增量推进工作，便于随时检查进度并给出反馈。"
+      }
+    },
+    {
+      "title": {
+        "en": "Deliver",
+        "id": "Serahkan",
+        "zh": "交付"
+      },
+      "desc": {
+        "en": "Deploy, document, and hand over the result so it can be used and continued.",
+        "id": "Deploy, dokumentasikan, dan serahkan hasilnya agar bisa dipakai dan dilanjutkan.",
+        "zh": "部署、编写文档并交付成果，确保可以投入使用并继续维护。"
+      }
+    }
+  ],
+  "faq": [
+    {
+      "q": {
+        "en": "Who is Amirul Fatih?",
+        "id": "Siapa Amirul Fatih?",
+        "zh": "Amirul Fatih 是谁？"
+      },
+      "a": {
+        "en": "M. Amirul Fatih is an Informatics student at Universitas Islam Nahdlatul Ulama (UNISNU) Jepara, Indonesia, with a strong interest in software engineering, artificial intelligence, and emerging technologies.",
+        "id": "M. Amirul Fatih adalah mahasiswa Informatika di Universitas Islam Nahdlatul Ulama (UNISNU) Jepara, Indonesia, dengan minat kuat pada rekayasa perangkat lunak, kecerdasan buatan, dan teknologi yang sedang berkembang.",
+        "zh": "M. Amirul Fatih 是印度尼西亚 Universitas Islam Nahdlatul Ulama（UNISNU）Jepara 的信息学专业学生，对软件工程、人工智能和新兴技术有浓厚兴趣。"
+      }
+    },
+    {
+      "q": {
+        "en": "What are you currently learning and exploring?",
+        "id": "Apa yang sedang dipelajari dan dieksplorasi?",
+        "zh": "目前在学习与探索什么？"
+      },
+      "a": {
+        "en": "AI-powered agents, intelligent automation systems, data engineering technologies, and technology-driven visual experiences — with a focus on building things from the ground up.",
+        "id": "Agen berbasis AI, sistem otomasi cerdas, teknologi rekayasa data, dan pengalaman visual berbasis teknologi — dengan fokus membangun sesuatu dari awal.",
+        "zh": "AI 智能体、智能自动化系统、数据工程技术以及技术驱动的视觉体验 — 重点是从头开始构建东西。"
+      }
+    },
+    {
+      "q": {
+        "en": "What technologies do you work with?",
+        "id": "Teknologi apa yang kamu pakai?",
+        "zh": "你使用哪些技术？"
+      },
+      "a": {
+        "en": "Core stack: TypeScript, JavaScript, Python, React, Next.js, Node.js, Tailwind CSS, Express, Laravel, PHP, MySQL, PostgreSQL, Docker, OpenAI, Gemini, n8n, Three.js, and AWS — plus anything needed for the project.",
+        "id": "Stack utama: TypeScript, JavaScript, Python, React, Next.js, Node.js, Tailwind CSS, Express, Laravel, PHP, MySQL, PostgreSQL, Docker, OpenAI, Gemini, n8n, Three.js, dan AWS — plus teknologi lain sesuai kebutuhan proyek.",
+        "zh": "核心技术栈：TypeScript、JavaScript、Python、React、Next.js、Node.js、Tailwind CSS、Express、Laravel、PHP、MySQL、PostgreSQL、Docker、OpenAI、Gemini、n8n、Three.js 和 AWS — 以及项目所需的其他技术。"
+      }
+    },
+    {
+      "q": {
+        "en": "Are you available for projects or collaboration?",
+        "id": "Apakah kamu terbuka untuk proyek atau kolaborasi?",
+        "zh": "你接受项目合作或交流吗？"
+      },
+      "a": {
+        "en": "This answer is a placeholder — availability details will be updated soon. In the meantime, feel free to reach out through the contact page.",
+        "id": "Jawaban ini masih placeholder — detail ketersediaan akan diperbarui. Sementara itu, silakan hubungi lewat halaman kontak.",
+        "zh": "此回答为占位内容 — 可用时间与合作细节将稍后更新。目前欢迎通过联系页面沟通。"
+      }
+    },
+    {
+      "q": {
+        "en": "What are the service prices?",
+        "id": "Berapa harga layanannya?",
+        "zh": "服务价格是多少？"
+      },
+      "a": {
+        "en": "Pricing is still a placeholder. Service packages and real rates will be added soon — until then, use the contact form to discuss your needs.",
+        "id": "Harga masih placeholder. Paket layanan dan tarif asli akan segera ditambahkan — sementara itu, gunakan form kontak untuk berdiskusi.",
+        "zh": "价格仍为占位内容。服务套餐和真实报价将很快补充 — 在此之前，请通过联系表单说明需求。"
+      }
+    },
+    {
+      "q": {
+        "en": "How can I contact you?",
+        "id": "Bagaimana cara menghubungi kamu?",
+        "zh": "如何联系你？"
+      },
+      "a": {
+        "en": "Use the contact form on this site, or the email and WhatsApp links on the Contact page. Contact details are placeholders for now and will be replaced with the real ones.",
+        "id": "Gunakan form kontak di situs ini, atau tautan email dan WhatsApp di halaman Kontak. Detail kontak masih placeholder dan akan diganti dengan yang asli.",
+        "zh": "可以使用本站的联系表单，或联系页面上的邮箱与 WhatsApp 链接。联系方式目前为占位内容，稍后替换为真实信息。"
+      }
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Placeholder Testimonial 1",
+      "role": {
+        "en": "Sample role — replace",
+        "id": "Contoh peran — ganti",
+        "zh": "示例角色 — 请替换"
+      },
+      "quote": {
+        "en": "This is a placeholder testimonial. Replace it with a real quote from a client, lecturer, teammate, or collaborator.",
+        "id": "Ini adalah testimoni placeholder. Ganti dengan kutipan asli dari klien, dosen, rekan tim, atau kolaborator.",
+        "zh": "这是占位评价内容。请替换为来自客户、老师、队友或合作者的真实评价。"
+      },
+      "img": "/img/testimonials/placeholder-1.png"
+    },
+    {
+      "name": "Placeholder Testimonial 2",
+      "role": {
+        "en": "Sample role — replace",
+        "id": "Contoh peran — ganti",
+        "zh": "示例角色 — 请替换"
+      },
+      "quote": {
+        "en": "Second placeholder testimonial. Use this space for feedback from a project, organization, or competition once you have real quotes.",
+        "id": "Testimoni placeholder kedua. Gunakan ruang ini untuk masukan dari proyek, organisasi, atau kompetisi setelah ada kutipan asli.",
+        "zh": "第二个占位评价。获得真实评价后，可在此展示来自项目、组织或竞赛的反馈。"
+      },
+      "img": "/img/testimonials/placeholder-2.png"
+    }
+  ],
+  "headlineRotator": {
+    "en": [
+      "practical software",
+      "AI-powered agents",
+      "intelligent automation",
+      "technology-driven experiences"
+    ],
+    "id": [
+      "perangkat lunak praktis",
+      "agen bertenaga AI",
+      "otomasi cerdas",
+      "pengalaman berbasis teknologi"
+    ],
+    "zh": [
+      "实用软件",
+      "AI 智能体",
+      "智能自动化",
+      "技术驱动的视觉体验"
+    ]
+  },
+  "projects": [
+    {
+      "id": "roast-arena",
+      "title": {
+        "en": "Roast Arena",
+        "id": "Roast Arena",
+        "zh": "Roast Arena"
+      },
+      "year": "2026",
+      "role": {
+        "en": "Personal project · Browser game",
+        "id": "Proyek pribadi · Game browser",
+        "zh": "个人项目 · 浏览器游戏"
+      },
+      "desc": {
+        "en": "Offline browser mini-game where you duel RoastBot 9000 with Indonesian roasts. Features three arena modes (ROOKIE, NORMAL, SAVAGE), quick-prompt chips, combo and critical hits, animated HP bars, a local smart roast engine, Web Audio SFX, a downloadable result card, full keyboard controls, ARIA live regions, and reduced-motion support. Dependency-free — no backend, bundler, database, or API key; open index.html and play.",
+        "id": "Game browser offline untuk duel roasting melawan RoastBot 9000 dalam Bahasa Indonesia. Punya tiga mode arena (ROOKIE, NORMAL, SAVAGE), chip quick-prompt, combo dan critical hit, HP bar animasi, mesin roast lokal, SFX Web Audio, kartu hasil yang bisa diunduh, kontrol keyboard penuh, ARIA live region, dan dukungan reduced-motion. Tanpa dependensi — tanpa backend, bundler, database, atau API key; buka index.html dan langsung main.",
+        "zh": "离线浏览器小游戏，用印尼语吐槽与 RoastBot 9000 对决。包含三种竞技场模式（ROOKIE、NORMAL、SAVAGE）、快捷提示词、连击与暴击、动态血条、本地智能吐槽引擎、Web Audio 音效、可下载的战绩卡、完整键盘操作、ARIA 实时区域与减少动效支持。零依赖——无需后端、打包器、数据库或 API key，打开 index.html 即可游玩。"
+      },
+      "tags": [
+        {
+          "en": "Browser Game",
+          "id": "Game Browser",
+          "zh": "浏览器游戏"
+        },
+        {
+          "en": "Offline-first",
+          "id": "Offline-first",
+          "zh": "离线优先"
+        },
+        {
+          "en": "Accessibility",
+          "id": "Aksesibilitas",
+          "zh": "无障碍"
+        },
+        {
+          "en": "Vanilla JS",
+          "id": "Vanilla JS",
+          "zh": "原生 JS"
+        }
+      ],
+      "skills": [
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "Web Audio API",
+        "Canvas",
+        "localStorage"
+      ],
+      "thumb": "/img/projects/roast-arena/cover.jpg",
+      "gallery": [
+        {
+          "src": "/img/projects/roast-arena/cover.jpg",
+          "caption": {
+            "en": "Arena view — RoastBot 9000 waiting for the first roast",
+            "id": "Tampilan arena — RoastBot 9000 menunggu roast pertama",
+            "zh": "竞技场界面 — RoastBot 9000 等待第一句吐槽"
+          }
+        },
+        {
+          "src": "/img/projects/roast-arena/battle.jpg",
+          "caption": {
+            "en": "Live duel — HP bars, combo state, and typewriter battle feed",
+            "id": "Duel langsung — HP bar, status combo, dan feed pertarungan typewriter",
+            "zh": "实时对决 — 血条、连击状态与打字机式战斗播报"
+          }
+        }
+      ],
+      "category": "Web Game",
+      "featured": true,
+      "repo": "https://github.com/Project-FA/roast-arena"
+    },
+    {
+      "id": "web-katalog-gebyok",
+      "title": {
+        "en": "MSM Royal Furniture — Gebyok Catalog",
+        "id": "Web Katalog Gebyok — MSM Royal Furniture",
+        "zh": "MSM Royal Furniture — 木雕产品目录"
+      },
+      "year": "2026",
+      "role": {
+        "en": "Business catalog site · Static web",
+        "id": "Situs katalog bisnis · Web statis",
+        "zh": "商业目录网站 · 静态网页"
+      },
+      "desc": {
+        "en": "Static product catalog website for MSM Royal Furniture, a Jepara teak wood gebyok and carved furniture business. Loads 6 products, a 6-photo installation gallery, and 3 testimonials from JSON; includes category filters, product detail modals, a gallery lightbox, FAQ accordion, slider, WhatsApp order and consultation links, and a responsive layout built with modular CSS and vanilla JavaScript — no build step.",
+        "id": "Situs katalog produk statis untuk MSM Royal Furniture, usaha gebyok jati dan furniture ukir Jepara. Memuat 6 produk, galeri instalasi 6 foto, dan 3 testimoni dari JSON; dilengkapi filter kategori, modal detail produk, lightbox galeri, FAQ accordion, slider, tautan pesan dan konsultasi WhatsApp, serta tata letak responsif dengan CSS modular dan JavaScript vanilla — tanpa build step.",
+        "zh": "MSM Royal Furniture 的静态产品目录网站，该商家位于 Jepara，经营柚木木雕隔断与雕刻家具。从 JSON 加载 6 款产品、6 张安装案例图库和 3 条客户评价；提供分类筛选、产品详情弹窗、图库灯箱、FAQ 折叠面板、轮播、WhatsApp 下单与咨询链接，以及基于模块化 CSS 和原生 JavaScript 的响应式布局——无需构建步骤。"
+      },
+      "tags": [
+        {
+          "en": "Static Catalog",
+          "id": "Katalog Statis",
+          "zh": "静态目录"
+        },
+        {
+          "en": "Responsive UI",
+          "id": "UI Responsif",
+          "zh": "响应式界面"
+        },
+        {
+          "en": "JSON-driven",
+          "id": "Berbasis JSON",
+          "zh": "JSON 驱动"
+        },
+        {
+          "en": "WhatsApp Order",
+          "id": "Pesan via WhatsApp",
+          "zh": "WhatsApp 下单"
+        }
+      ],
+      "skills": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "JSON",
+        "WhatsApp"
+      ],
+      "thumb": "/img/projects/web-katalog-gebyok/cover.jpg",
+      "gallery": [
+        {
+          "src": "/img/projects/web-katalog-gebyok/cover.jpg",
+          "caption": {
+            "en": "Landing hero — Jepara teak wood gebyok and luxury furniture",
+            "id": "Hero beranda — gebyok jati dan furniture mewah Jepara",
+            "zh": "首页主视觉 — Jepara 柚木木雕隔断与高端家具"
+          }
+        },
+        {
+          "src": "/img/projects/web-katalog-gebyok/catalog.jpg",
+          "caption": {
+            "en": "Product catalog — category filters, specs, and WhatsApp order buttons",
+            "id": "Katalog produk — filter kategori, spesifikasi, dan tombol pesan WhatsApp",
+            "zh": "产品目录 — 分类筛选、规格参数与 WhatsApp 下单按钮"
+          }
+        },
+        {
+          "src": "/img/projects/web-katalog-gebyok/gallery.jpg",
+          "caption": {
+            "en": "Installation gallery — masonry-style photo grid with lightbox",
+            "id": "Galeri instalasi — grid foto bergaya masonry dengan lightbox",
+            "zh": "安装案例图库 — 带灯箱的瀑布流照片网格"
+          }
+        }
+      ],
+      "category": "Web App",
+      "featured": true,
+      "url": "https://project-fa.github.io/Web-katalog-gebyok/",
+      "repo": "https://github.com/Project-FA/Web-katalog-gebyok"
+    }
+  ],
+  "featuredProjects": [
+    {
+      "id": "roast-arena",
+      "title": {
+        "en": "Roast Arena",
+        "id": "Roast Arena",
+        "zh": "Roast Arena"
+      },
+      "year": "2026",
+      "role": {
+        "en": "Personal project · Browser game",
+        "id": "Proyek pribadi · Game browser",
+        "zh": "个人项目 · 浏览器游戏"
+      },
+      "desc": {
+        "en": "Offline browser mini-game where you duel RoastBot 9000 with Indonesian roasts. Features three arena modes (ROOKIE, NORMAL, SAVAGE), quick-prompt chips, combo and critical hits, animated HP bars, a local smart roast engine, Web Audio SFX, a downloadable result card, full keyboard controls, ARIA live regions, and reduced-motion support. Dependency-free — no backend, bundler, database, or API key; open index.html and play.",
+        "id": "Game browser offline untuk duel roasting melawan RoastBot 9000 dalam Bahasa Indonesia. Punya tiga mode arena (ROOKIE, NORMAL, SAVAGE), chip quick-prompt, combo dan critical hit, HP bar animasi, mesin roast lokal, SFX Web Audio, kartu hasil yang bisa diunduh, kontrol keyboard penuh, ARIA live region, dan dukungan reduced-motion. Tanpa dependensi — tanpa backend, bundler, database, atau API key; buka index.html dan langsung main.",
+        "zh": "离线浏览器小游戏，用印尼语吐槽与 RoastBot 9000 对决。包含三种竞技场模式（ROOKIE、NORMAL、SAVAGE）、快捷提示词、连击与暴击、动态血条、本地智能吐槽引擎、Web Audio 音效、可下载的战绩卡、完整键盘操作、ARIA 实时区域与减少动效支持。零依赖——无需后端、打包器、数据库或 API key，打开 index.html 即可游玩。"
+      },
+      "tags": [
+        {
+          "en": "Browser Game",
+          "id": "Game Browser",
+          "zh": "浏览器游戏"
+        },
+        {
+          "en": "Offline-first",
+          "id": "Offline-first",
+          "zh": "离线优先"
+        },
+        {
+          "en": "Accessibility",
+          "id": "Aksesibilitas",
+          "zh": "无障碍"
+        },
+        {
+          "en": "Vanilla JS",
+          "id": "Vanilla JS",
+          "zh": "原生 JS"
+        }
+      ],
+      "skills": [
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "Web Audio API",
+        "Canvas",
+        "localStorage"
+      ],
+      "thumb": "/img/projects/roast-arena/cover.jpg",
+      "gallery": [
+        {
+          "src": "/img/projects/roast-arena/cover.jpg",
+          "caption": {
+            "en": "Arena view — RoastBot 9000 waiting for the first roast",
+            "id": "Tampilan arena — RoastBot 9000 menunggu roast pertama",
+            "zh": "竞技场界面 — RoastBot 9000 等待第一句吐槽"
+          }
+        },
+        {
+          "src": "/img/projects/roast-arena/battle.jpg",
+          "caption": {
+            "en": "Live duel — HP bars, combo state, and typewriter battle feed",
+            "id": "Duel langsung — HP bar, status combo, dan feed pertarungan typewriter",
+            "zh": "实时对决 — 血条、连击状态与打字机式战斗播报"
+          }
+        }
+      ],
+      "category": "Web Game",
+      "featured": true,
+      "repo": "https://github.com/Project-FA/roast-arena"
+    },
+    {
+      "id": "web-katalog-gebyok",
+      "title": {
+        "en": "MSM Royal Furniture — Gebyok Catalog",
+        "id": "Web Katalog Gebyok — MSM Royal Furniture",
+        "zh": "MSM Royal Furniture — 木雕产品目录"
+      },
+      "year": "2026",
+      "role": {
+        "en": "Business catalog site · Static web",
+        "id": "Situs katalog bisnis · Web statis",
+        "zh": "商业目录网站 · 静态网页"
+      },
+      "desc": {
+        "en": "Static product catalog website for MSM Royal Furniture, a Jepara teak wood gebyok and carved furniture business. Loads 6 products, a 6-photo installation gallery, and 3 testimonials from JSON; includes category filters, product detail modals, a gallery lightbox, FAQ accordion, slider, WhatsApp order and consultation links, and a responsive layout built with modular CSS and vanilla JavaScript — no build step.",
+        "id": "Situs katalog produk statis untuk MSM Royal Furniture, usaha gebyok jati dan furniture ukir Jepara. Memuat 6 produk, galeri instalasi 6 foto, dan 3 testimoni dari JSON; dilengkapi filter kategori, modal detail produk, lightbox galeri, FAQ accordion, slider, tautan pesan dan konsultasi WhatsApp, serta tata letak responsif dengan CSS modular dan JavaScript vanilla — tanpa build step.",
+        "zh": "MSM Royal Furniture 的静态产品目录网站，该商家位于 Jepara，经营柚木木雕隔断与雕刻家具。从 JSON 加载 6 款产品、6 张安装案例图库和 3 条客户评价；提供分类筛选、产品详情弹窗、图库灯箱、FAQ 折叠面板、轮播、WhatsApp 下单与咨询链接，以及基于模块化 CSS 和原生 JavaScript 的响应式布局——无需构建步骤。"
+      },
+      "tags": [
+        {
+          "en": "Static Catalog",
+          "id": "Katalog Statis",
+          "zh": "静态目录"
+        },
+        {
+          "en": "Responsive UI",
+          "id": "UI Responsif",
+          "zh": "响应式界面"
+        },
+        {
+          "en": "JSON-driven",
+          "id": "Berbasis JSON",
+          "zh": "JSON 驱动"
+        },
+        {
+          "en": "WhatsApp Order",
+          "id": "Pesan via WhatsApp",
+          "zh": "WhatsApp 下单"
+        }
+      ],
+      "skills": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "JSON",
+        "WhatsApp"
+      ],
+      "thumb": "/img/projects/web-katalog-gebyok/cover.jpg",
+      "gallery": [
+        {
+          "src": "/img/projects/web-katalog-gebyok/cover.jpg",
+          "caption": {
+            "en": "Landing hero — Jepara teak wood gebyok and luxury furniture",
+            "id": "Hero beranda — gebyok jati dan furniture mewah Jepara",
+            "zh": "首页主视觉 — Jepara 柚木木雕隔断与高端家具"
+          }
+        },
+        {
+          "src": "/img/projects/web-katalog-gebyok/catalog.jpg",
+          "caption": {
+            "en": "Product catalog — category filters, specs, and WhatsApp order buttons",
+            "id": "Katalog produk — filter kategori, spesifikasi, dan tombol pesan WhatsApp",
+            "zh": "产品目录 — 分类筛选、规格参数与 WhatsApp 下单按钮"
+          }
+        },
+        {
+          "src": "/img/projects/web-katalog-gebyok/gallery.jpg",
+          "caption": {
+            "en": "Installation gallery — masonry-style photo grid with lightbox",
+            "id": "Galeri instalasi — grid foto bergaya masonry dengan lightbox",
+            "zh": "安装案例图库 — 带灯箱的瀑布流照片网格"
+          }
+        }
+      ],
+      "category": "Web App",
+      "featured": true,
+      "url": "https://project-fa.github.io/Web-katalog-gebyok/",
+      "repo": "https://github.com/Project-FA/Web-katalog-gebyok"
+    }
+  ],
+  "certs": [
+    {
+      "id": "dicoding-spec-driven-development-kiro",
+      "name": "Spec-Driven Development dengan Kiro",
+      "issuer": {
+        "en": "Dicoding Academy",
+        "id": "Dicoding Academy",
+        "zh": "Dicoding Academy"
+      },
+      "date": "Dec 2026",
+      "img": "/img/certificates/dicoding-spec-driven-development-kiro.png",
+      "tags": [
+        {
+          "en": "Dicoding Academy",
+          "id": "Dicoding Academy",
+          "zh": "Dicoding Academy"
+        },
+        {
+          "en": "Course Completion",
+          "id": "Penyelesaian Kursus",
+          "zh": "课程结业"
+        }
+      ],
+      "desc": {
+        "en": "Course completion certificate from Dicoding Academy for completing \"Spec-Driven Development dengan Kiro\" (19 December 2026), a 10-hour class covering requirements, design, and task implementation workflows with Kiro, prompt engineering for SDD, and AI-assisted code quality practices. Credential QLZ9N9K79Z5D is verifiable online and valid until 19 December 2029.",
+        "id": "Sertifikat kelulusan kelas \"Spec-Driven Development dengan Kiro\" dari Dicoding Academy (19 Desember 2026), kelas 10 jam yang membahas alur Requirements, Design, dan Implementasi Task dengan Kiro, prompt engineering untuk SDD, serta praktik kualitas kode berbasis AI. Kredensial QLZ9N9K79Z5D dapat diverifikasi online dan berlaku hingga 19 Desember 2029.",
+        "zh": "由 Dicoding Academy 颁发的《Spec-Driven Development dengan Kiro》课程结业证书（2026 年 12 月 19 日）。课程共 10 小时，涵盖使用 Kiro 进行需求、设计与任务实现的规范驱动开发流程、面向 SDD 的提示词工程，以及 AI 辅助代码质量实践。证书编号 QLZ9N9K79Z5D 可在线验证，有效期至 2029 年 12 月 19 日。"
+      },
+      "skills": [
+        "Spec-Driven Development",
+        "Kiro",
+        "Prompt Engineering",
+        "AI-Assisted Development",
+        "Software Design",
+        "Code Quality"
+      ],
+      "featured": true,
+      "verified": true,
+      "count": 1,
+      "kind": {
+        "en": "Course Completion",
+        "id": "Penyelesaian Kursus",
+        "zh": "课程结业"
+      },
+      "url": "https://www.dicoding.com/certificates/QLZ9N9K79Z5D"
+    }
+  ],
+  "certGroups": [
+    {
+      "id": "courses",
+      "label": {
+        "en": "Courses & certifications",
+        "id": "Kursus & sertifikasi",
+        "zh": "课程与认证"
+      },
+      "desc": {
+        "en": "Course completion certificates and professional learning credentials.",
+        "id": "Sertifikat penyelesaian kursus dan kredensial pembelajaran profesional.",
+        "zh": "课程结业证书与专业学习认证。"
+      },
+      "ids": [
+        "dicoding-spec-driven-development-kiro"
+      ]
+    }
+  ],
+  "certsFeatured": [
+    {
+      "id": "dicoding-spec-driven-development-kiro",
+      "name": "Spec-Driven Development dengan Kiro",
+      "issuer": {
+        "en": "Dicoding Academy",
+        "id": "Dicoding Academy",
+        "zh": "Dicoding Academy"
+      },
+      "date": "Dec 2026",
+      "img": "/img/certificates/dicoding-spec-driven-development-kiro.png",
+      "tags": [
+        {
+          "en": "Dicoding Academy",
+          "id": "Dicoding Academy",
+          "zh": "Dicoding Academy"
+        },
+        {
+          "en": "Course Completion",
+          "id": "Penyelesaian Kursus",
+          "zh": "课程结业"
+        }
+      ],
+      "desc": {
+        "en": "Course completion certificate from Dicoding Academy for completing \"Spec-Driven Development dengan Kiro\" (19 December 2026), a 10-hour class covering requirements, design, and task implementation workflows with Kiro, prompt engineering for SDD, and AI-assisted code quality practices. Credential QLZ9N9K79Z5D is verifiable online and valid until 19 December 2029.",
+        "id": "Sertifikat kelulusan kelas \"Spec-Driven Development dengan Kiro\" dari Dicoding Academy (19 Desember 2026), kelas 10 jam yang membahas alur Requirements, Design, dan Implementasi Task dengan Kiro, prompt engineering untuk SDD, serta praktik kualitas kode berbasis AI. Kredensial QLZ9N9K79Z5D dapat diverifikasi online dan berlaku hingga 19 Desember 2029.",
+        "zh": "由 Dicoding Academy 颁发的《Spec-Driven Development dengan Kiro》课程结业证书（2026 年 12 月 19 日）。课程共 10 小时，涵盖使用 Kiro 进行需求、设计与任务实现的规范驱动开发流程、面向 SDD 的提示词工程，以及 AI 辅助代码质量实践。证书编号 QLZ9N9K79Z5D 可在线验证，有效期至 2029 年 12 月 19 日。"
+      },
+      "skills": [
+        "Spec-Driven Development",
+        "Kiro",
+        "Prompt Engineering",
+        "AI-Assisted Development",
+        "Software Design",
+        "Code Quality"
+      ],
+      "featured": true,
+      "verified": true,
+      "count": 1,
+      "kind": {
+        "en": "Course Completion",
+        "id": "Penyelesaian Kursus",
+        "zh": "课程结业"
+      },
+      "url": "https://www.dicoding.com/certificates/QLZ9N9K79Z5D"
+    }
+  ],
+  "featuredCerts": [
+    {
+      "id": "dicoding-spec-driven-development-kiro",
+      "name": "Spec-Driven Development dengan Kiro",
+      "issuer": {
+        "en": "Dicoding Academy",
+        "id": "Dicoding Academy",
+        "zh": "Dicoding Academy"
+      },
+      "date": "Dec 2026",
+      "img": "/img/certificates/dicoding-spec-driven-development-kiro.png",
+      "tags": [
+        {
+          "en": "Dicoding Academy",
+          "id": "Dicoding Academy",
+          "zh": "Dicoding Academy"
+        },
+        {
+          "en": "Course Completion",
+          "id": "Penyelesaian Kursus",
+          "zh": "课程结业"
+        }
+      ],
+      "desc": {
+        "en": "Course completion certificate from Dicoding Academy for completing \"Spec-Driven Development dengan Kiro\" (19 December 2026), a 10-hour class covering requirements, design, and task implementation workflows with Kiro, prompt engineering for SDD, and AI-assisted code quality practices. Credential QLZ9N9K79Z5D is verifiable online and valid until 19 December 2029.",
+        "id": "Sertifikat kelulusan kelas \"Spec-Driven Development dengan Kiro\" dari Dicoding Academy (19 Desember 2026), kelas 10 jam yang membahas alur Requirements, Design, dan Implementasi Task dengan Kiro, prompt engineering untuk SDD, serta praktik kualitas kode berbasis AI. Kredensial QLZ9N9K79Z5D dapat diverifikasi online dan berlaku hingga 19 Desember 2029.",
+        "zh": "由 Dicoding Academy 颁发的《Spec-Driven Development dengan Kiro》课程结业证书（2026 年 12 月 19 日）。课程共 10 小时，涵盖使用 Kiro 进行需求、设计与任务实现的规范驱动开发流程、面向 SDD 的提示词工程，以及 AI 辅助代码质量实践。证书编号 QLZ9N9K79Z5D 可在线验证，有效期至 2029 年 12 月 19 日。"
+      },
+      "skills": [
+        "Spec-Driven Development",
+        "Kiro",
+        "Prompt Engineering",
+        "AI-Assisted Development",
+        "Software Design",
+        "Code Quality"
+      ],
+      "featured": true,
+      "verified": true,
+      "count": 1,
+      "kind": {
+        "en": "Course Completion",
+        "id": "Penyelesaian Kursus",
+        "zh": "课程结业"
+      },
+      "url": "https://www.dicoding.com/certificates/QLZ9N9K79Z5D"
+    }
+  ],
+  "career": [
+    {
+      "period": {
+        "en": "Present — start year to be added",
+        "id": "Sekarang — tahun masuk menyusul",
+        "zh": "至今 — 入学年份待补充"
+      },
+      "start": "",
+      "end": null,
+      "role": {
+        "en": "Informatics Student (S1)",
+        "id": "Mahasiswa Informatika (S1)",
+        "zh": "信息学本科生"
+      },
+      "org": "Universitas Islam Nahdlatul Ulama (UNISNU) Jepara",
+      "location": {
+        "en": "Jepara, Central Java, Indonesia",
+        "id": "Jepara, Jawa Tengah, Indonesia",
+        "zh": "印度尼西亚 中爪哇省 杰帕拉"
+      },
+      "website": "https://unisnu.ac.id",
+      "logo": "/img/career/unisnu-placeholder.png",
+      "desc": {
+        "en": "Studying Informatics at UNISNU Jepara with a strong interest in software engineering, artificial intelligence, and emerging technologies. Details such as start year, GPA, coursework, and organizations are placeholders to be filled in.",
+        "id": "Menempuh studi Informatika di UNISNU Jepara dengan minat kuat pada rekayasa perangkat lunak, kecerdasan buatan, dan teknologi yang sedang berkembang. Detail seperti tahun masuk, IPK, mata kuliah, dan organisasi masih placeholder untuk dilengkapi.",
+        "zh": "在 UNISNU Jepara 学习信息学，对软件工程、人工智能和新兴技术有浓厚兴趣。入学年份、成绩、课程和组织经历等细节尚为占位内容，待补充。"
+      },
+      "points": [
+        {
+          "en": "Focus areas: software engineering, artificial intelligence, and emerging technologies.",
+          "id": "Fokus: rekayasa perangkat lunak, kecerdasan buatan, dan teknologi yang sedang berkembang.",
+          "zh": "关注方向：软件工程、人工智能和新兴技术。"
+        },
+        {
+          "en": "Exploring AI-powered agents, intelligent automation, data engineering, and technology-driven visual experiences.",
+          "id": "Menjelajahi agen berbasis AI, otomasi cerdas, rekayasa data, dan pengalaman visual berbasis teknologi.",
+          "zh": "探索 AI 智能体、智能自动化、数据工程以及技术驱动的视觉体验。"
+        },
+        {
+          "en": "Building practical projects from the ground up (placeholder entry — add real coursework, projects, or organizations here).",
+          "id": "Membangun proyek praktis dari awal (entri placeholder — tambahkan mata kuliah, proyek, atau organisasi asli di sini).",
+          "zh": "从头构建实用项目（占位条目 — 请在此添加真实课程、项目或组织经历）。"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": {
+        "en": "Main Portfolio",
+        "id": "Portofolio Utama",
+        "zh": "个人主页"
+      },
+      "note": {
+        "en": "Interactive showcase & background",
+        "id": "Showcase interaktif & latar belakang",
+        "zh": "交互式主页与个人介绍"
+      },
+      "url": "/",
+      "icon": "web",
+      "featured": true
+    },
+    {
+      "label": {
+        "en": "Contact me",
+        "id": "Hubungi saya",
+        "zh": "联系我"
+      },
+      "note": {
+        "en": "Project brief, question, or just say hi",
+        "id": "Ringkasan proyek, pertanyaan, atau sekadar menyapa",
+        "zh": "项目需求、咨询或打个招呼"
+      },
+      "url": "/contact",
+      "icon": "mail"
+    },
+    {
+      "label": {
+        "en": "Projects",
+        "id": "Proyek",
+        "zh": "精选项目"
+      },
+      "note": {
+        "en": "Selected projects with live demos and source",
+        "id": "Proyek pilihan dengan demo dan kode sumber",
+        "zh": "精选项目，含线上演示与源码"
+      },
+      "url": "/projects",
+      "icon": "folder"
+    },
+    {
+      "label": {
+        "en": "Certificates",
+        "id": "Sertifikat",
+        "zh": "专业证书"
+      },
+      "note": {
+        "en": "Placeholder credentials",
+        "id": "Kredensial placeholder",
+        "zh": "占位证书"
+      },
+      "url": "/certificates",
+      "icon": "cert"
+    }
+  ],
+  "socialLinks": [
+    {
+      "icon": "whatsapp",
+      "label": {
+        "en": "WhatsApp",
+        "id": "WhatsApp",
+        "zh": "WhatsApp"
+      },
+      "url": "https://wa.me/6285713956322",
+      "external": true
+    },
+    {
+      "icon": "instagram",
+      "label": {
+        "en": "Instagram",
+        "id": "Instagram",
+        "zh": "Instagram"
+      },
+      "url": "https://www.instagram.com/amirulfatih/",
+      "external": true
+    },
+    {
+      "icon": "tiktok",
+      "label": {
+        "en": "TikTok",
+        "id": "TikTok",
+        "zh": "TikTok"
+      },
+      "url": "https://www.tiktok.com/@amirulfatih",
+      "external": true
+    },
+    {
+      "icon": "github",
+      "label": {
+        "en": "GitHub",
+        "id": "GitHub",
+        "zh": "GitHub"
+      },
+      "url": "https://github.com/Project-FA",
+      "external": true
+    },
+    {
+      "icon": "linkedin",
+      "label": {
+        "en": "LinkedIn",
+        "id": "LinkedIn",
+        "zh": "LinkedIn"
+      },
+      "url": "https://www.linkedin.com/in/amirulfatih",
+      "external": true
+    }
+  ],
+  "hubs": [],
+  "contactTypes": [
+    {
+      "en": "Web App",
+      "id": "Aplikasi Web",
+      "zh": "Web 应用"
+    },
+    {
+      "en": "AI & Automation",
+      "id": "AI & Otomasi",
+      "zh": "AI 与自动化"
+    },
+    {
+      "en": "Data & Scripting",
+      "id": "Data & Skrip",
+      "zh": "数据与脚本"
+    },
+    {
+      "en": "Collaboration",
+      "id": "Kolaborasi",
+      "zh": "学习与交流"
+    },
+    {
+      "en": "Other",
+      "id": "Lainnya",
+      "zh": "其他"
+    }
+  ],
+  "budgets": [
+    {
+      "en": "< Rp 1jt",
+      "id": "< Rp 1jt",
+      "zh": "< Rp 100万"
+    },
+    {
+      "en": "Rp 1–3jt",
+      "id": "Rp 1–3jt",
+      "zh": "Rp 100万–300万"
+    },
+    {
+      "en": "Rp 3–8jt",
+      "id": "Rp 3–8jt",
+      "zh": "Rp 300万–800万"
+    },
+    {
+      "en": "Rp 8–20jt",
+      "id": "Rp 8–20jt",
+      "zh": "Rp 800万–2000万"
+    },
+    {
+      "en": "Let's discuss",
+      "id": "Diskusikan dulu",
+      "zh": "面议"
+    }
+  ],
+  "timelines": [
+    {
+      "en": "ASAP",
+      "id": "Secepatnya",
+      "zh": "越快越好"
+    },
+    {
+      "en": "Within 2 weeks",
+      "id": "Dalam 2 minggu",
+      "zh": "两周内"
+    },
+    {
+      "en": "1 month",
+      "id": "1 bulan",
+      "zh": "一个月内"
+    },
+    {
+      "en": "Flexible",
+      "id": "Fleksibel",
+      "zh": "时间灵活"
+    }
+  ],
+  "budgetNote": {
+    "en": "Pricing and service packages are still placeholders. Final rates will be updated soon — tell me your needs and budget, and I will respond honestly about what fits.",
+    "id": "Harga dan paket layanan masih placeholder. Tarif final akan segera diperbarui — ceritakan kebutuhan dan budgetmu, saya akan menjawab jujur apakah cocok.",
+    "zh": "价格和服务套餐仍为占位内容，最终报价稍后更新 — 欢迎说明需求与预算，我会如实回复是否合适。"
+  }
+}
