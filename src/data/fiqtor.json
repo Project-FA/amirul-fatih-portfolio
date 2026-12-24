@@ -677,6 +677,51 @@
         "zh": "荣誉"
       },
       "url": "/pdf/Piagam_Penghargaan_Hackathon_303.pdf"
+    },
+    {
+      "id": "dicoding-spec-driven-development-kiro",
+      "name": "Spec-Driven Development dengan Kiro",
+      "issuer": {
+        "en": "Dicoding Academy",
+        "id": "Dicoding Academy",
+        "zh": "Dicoding Academy"
+      },
+      "date": "Dec 2026",
+      "img": "/img/certificates/dicoding-spec-driven-development-kiro.png",
+      "tags": [
+        {
+          "en": "Dicoding Academy",
+          "id": "Dicoding Academy",
+          "zh": "Dicoding Academy"
+        },
+        {
+          "en": "Course Completion",
+          "id": "Penyelesaian Kursus",
+          "zh": "课程结业"
+        }
+      ],
+      "desc": {
+        "en": "Course completion certificate from Dicoding Academy for completing \"Spec-Driven Development dengan Kiro\" (19 December 2026), a 10-hour class covering requirements, design, and task implementation workflows with Kiro, prompt engineering for SDD, and AI-assisted code quality practices. Credential QLZ9N9K79Z5D is verifiable online and valid until 19 December 2029.",
+        "id": "Sertifikat kelulusan kelas \"Spec-Driven Development dengan Kiro\" dari Dicoding Academy (19 Desember 2026), kelas 10 jam yang membahas alur Requirements, Design, dan Implementasi Task dengan Kiro, prompt engineering untuk SDD, serta praktik kualitas kode berbasis AI. Kredensial QLZ9N9K79Z5D dapat diverifikasi online dan berlaku hingga 19 Desember 2029.",
+        "zh": "由 Dicoding Academy 颁发的《Spec-Driven Development dengan Kiro》课程结业证书（2026 年 12 月 19 日）。课程共 10 小时，涵盖使用 Kiro 进行需求、设计与任务实现的规范驱动开发流程、面向 SDD 的提示词工程，以及 AI 辅助代码质量实践。证书编号 QLZ9N9K79Z5D 可在线验证，有效期至 2029 年 12 月 19 日。"
+      },
+      "skills": [
+        "Spec-Driven Development",
+        "Kiro",
+        "Prompt Engineering",
+        "AI-Assisted Development",
+        "Software Design",
+        "Code Quality"
+      ],
+      "featured": true,
+      "verified": true,
+      "count": 1,
+      "kind": {
+        "en": "Course Completion",
+        "id": "Penyelesaian Kursus",
+        "zh": "课程结业"
+      },
+      "url": "https://www.dicoding.com/certificates/QLZ9N9K79Z5D"
     }
   ],
   "certGroups": [
@@ -694,6 +739,22 @@
       },
       "ids": [
         "hackathon-303-imphnen"
+      ]
+    },
+    {
+      "id": "courses",
+      "label": {
+        "en": "Courses & certifications",
+        "id": "Kursus & sertifikasi",
+        "zh": "课程与认证"
+      },
+      "desc": {
+        "en": "Course completion certificates and professional learning credentials.",
+        "id": "Sertifikat penyelesaian kursus dan kredensial pembelajaran profesional.",
+        "zh": "课程结业证书与专业学习认证。"
+      },
+      "ids": [
+        "dicoding-spec-driven-development-kiro"
       ]
     }
   ],
@@ -739,6 +800,51 @@
         "zh": "荣誉"
       },
       "url": "/pdf/Piagam_Penghargaan_Hackathon_303.pdf"
+    },
+    {
+      "id": "dicoding-spec-driven-development-kiro",
+      "name": "Spec-Driven Development dengan Kiro",
+      "issuer": {
+        "en": "Dicoding Academy",
+        "id": "Dicoding Academy",
+        "zh": "Dicoding Academy"
+      },
+      "date": "Dec 2026",
+      "img": "/img/certificates/dicoding-spec-driven-development-kiro.png",
+      "tags": [
+        {
+          "en": "Dicoding Academy",
+          "id": "Dicoding Academy",
+          "zh": "Dicoding Academy"
+        },
+        {
+          "en": "Course Completion",
+          "id": "Penyelesaian Kursus",
+          "zh": "课程结业"
+        }
+      ],
+      "desc": {
+        "en": "Course completion certificate from Dicoding Academy for completing \"Spec-Driven Development dengan Kiro\" (19 December 2026), a 10-hour class covering requirements, design, and task implementation workflows with Kiro, prompt engineering for SDD, and AI-assisted code quality practices. Credential QLZ9N9K79Z5D is verifiable online and valid until 19 December 2029.",
+        "id": "Sertifikat kelulusan kelas \"Spec-Driven Development dengan Kiro\" dari Dicoding Academy (19 Desember 2026), kelas 10 jam yang membahas alur Requirements, Design, dan Implementasi Task dengan Kiro, prompt engineering untuk SDD, serta praktik kualitas kode berbasis AI. Kredensial QLZ9N9K79Z5D dapat diverifikasi online dan berlaku hingga 19 Desember 2029.",
+        "zh": "由 Dicoding Academy 颁发的《Spec-Driven Development dengan Kiro》课程结业证书（2026 年 12 月 19 日）。课程共 10 小时，涵盖使用 Kiro 进行需求、设计与任务实现的规范驱动开发流程、面向 SDD 的提示词工程，以及 AI 辅助代码质量实践。证书编号 QLZ9N9K79Z5D 可在线验证，有效期至 2029 年 12 月 19 日。"
+      },
+      "skills": [
+        "Spec-Driven Development",
+        "Kiro",
+        "Prompt Engineering",
+        "AI-Assisted Development",
+        "Software Design",
+        "Code Quality"
+      ],
+      "featured": true,
+      "verified": true,
+      "count": 1,
+      "kind": {
+        "en": "Course Completion",
+        "id": "Penyelesaian Kursus",
+        "zh": "课程结业"
+      },
+      "url": "https://www.dicoding.com/certificates/QLZ9N9K79Z5D"
     }
   ],
   "featuredCerts": [
@@ -783,6 +889,51 @@
         "zh": "荣誉"
       },
       "url": "/pdf/Piagam_Penghargaan_Hackathon_303.pdf"
+    },
+    {
+      "id": "dicoding-spec-driven-development-kiro",
+      "name": "Spec-Driven Development dengan Kiro",
+      "issuer": {
+        "en": "Dicoding Academy",
+        "id": "Dicoding Academy",
+        "zh": "Dicoding Academy"
+      },
+      "date": "Dec 2026",
+      "img": "/img/certificates/dicoding-spec-driven-development-kiro.png",
+      "tags": [
+        {
+          "en": "Dicoding Academy",
+          "id": "Dicoding Academy",
+          "zh": "Dicoding Academy"
+        },
+        {
+          "en": "Course Completion",
+          "id": "Penyelesaian Kursus",
+          "zh": "课程结业"
+        }
+      ],
+      "desc": {
+        "en": "Course completion certificate from Dicoding Academy for completing \"Spec-Driven Development dengan Kiro\" (19 December 2026), a 10-hour class covering requirements, design, and task implementation workflows with Kiro, prompt engineering for SDD, and AI-assisted code quality practices. Credential QLZ9N9K79Z5D is verifiable online and valid until 19 December 2029.",
+        "id": "Sertifikat kelulusan kelas \"Spec-Driven Development dengan Kiro\" dari Dicoding Academy (19 Desember 2026), kelas 10 jam yang membahas alur Requirements, Design, dan Implementasi Task dengan Kiro, prompt engineering untuk SDD, serta praktik kualitas kode berbasis AI. Kredensial QLZ9N9K79Z5D dapat diverifikasi online dan berlaku hingga 19 Desember 2029.",
+        "zh": "由 Dicoding Academy 颁发的《Spec-Driven Development dengan Kiro》课程结业证书（2026 年 12 月 19 日）。课程共 10 小时，涵盖使用 Kiro 进行需求、设计与任务实现的规范驱动开发流程、面向 SDD 的提示词工程，以及 AI 辅助代码质量实践。证书编号 QLZ9N9K79Z5D 可在线验证，有效期至 2029 年 12 月 19 日。"
+      },
+      "skills": [
+        "Spec-Driven Development",
+        "Kiro",
+        "Prompt Engineering",
+        "AI-Assisted Development",
+        "Software Design",
+        "Code Quality"
+      ],
+      "featured": true,
+      "verified": true,
+      "count": 1,
+      "kind": {
+        "en": "Course Completion",
+        "id": "Penyelesaian Kursus",
+        "zh": "课程结业"
+      },
+      "url": "https://www.dicoding.com/certificates/QLZ9N9K79Z5D"
     }
   ],
   "career": [
