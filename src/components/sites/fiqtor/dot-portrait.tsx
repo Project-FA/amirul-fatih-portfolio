@@ -7,7 +7,7 @@ import rawConfig from "@/data/hero-config.json";
 interface PortraitData {
   w: number;
   h: number;
-  d: [number, number, number][];
+  d: [number, number, number, number?][];
 }
 interface PortraitConfig {
   fill: number;
@@ -88,15 +88,17 @@ export function DotPortrait({
     const homeY = new Float32Array(Z);
     const delay = new Float32Array(Z);
     const shade = new Uint8Array(Z);
+    const edge = new Float32Array(Z);
     const alpha = new Float32Array(Z);
     const targetX = new Float32Array(Z);
     const targetY = new Float32Array(Z);
 
     for (let i = 0; i < Z; i++) {
-      const [a, b, c] = ht.d[i];
+      const [a, b, c, e] = ht.d[i];
       px[i] = a;
       py[i] = b * GT;
       shade[i] = c;
+      edge[i] = e ?? 1;
     }
     const fieldW = ht.w;
     const fieldH = ht.h * GT;
@@ -280,6 +282,7 @@ export function DotPortrait({
         const radius =
           baseRadius *
           (0.05 + 0.95 * alpha[i]) *
+          edge[i] *
           (1 + breathe + glow * X.grow) *
           (settled ? 1 : easeOutCubic(appear));
         if (radius < 0.15) continue;
