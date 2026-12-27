@@ -312,7 +312,7 @@ html.ld .pt-ld,
     system-ui,
     Arial Black,
     sans-serif;
-  font-size: clamp(44px, 15vw, 220px);
+  font-size: clamp(44px, 11vw, 220px);
   font-weight: 800;
   line-height: 1;
   position: relative;
@@ -320,6 +320,18 @@ html.ld .pt-ld,
 .fiqtor-loader__word > span {
   white-space: nowrap;
   display: block;
+}
+.fiqtor-loader__part {
+  display: inline;
+}
+@media (max-width: 640px) {
+  .fiqtor-loader__word {
+    font-size: clamp(44px, 15vw, 220px);
+    text-align: center;
+  }
+  .fiqtor-loader__part {
+    display: block;
+  }
 }
 .fiqtor-loader__outline {
   color: #0000;
